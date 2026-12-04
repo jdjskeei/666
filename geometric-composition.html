@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Геометрическая композиция</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      background: #f1f0ec;
+      color: #202020;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(22px, 5vw, 32px);
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .composition {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      overflow: hidden;
+      background: #fff;
+      border: 2px solid #222;
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+    }
+
+    .shape {
+      position: absolute;
+      border-radius: 3px;
+    }
+
+    .square-one {
+      width: 66px;
+      height: 66px;
+      top: 15px;
+      left: 18px;
+      background: #ff595e;
+      transform: rotate(18deg);
+      z-index: 2;
+    }
+
+    .rectangle-one {
+      width: 95px;
+      height: 28px;
+      top: 28px;
+      left: 86px;
+      background: #1982c4;
+      transform: rotate(-24deg);
+      z-index: 4;
+    }
+
+    .circle-one {
+      width: 58px;
+      height: 58px;
+      top: 75px;
+      left: 12px;
+      background: #ffca3a;
+      border-radius: 50%;
+      z-index: 5;
+    }
+
+    .square-two {
+      width: 54px;
+      height: 54px;
+      top: 78px;
+      left: 78px;
+      background: #6a4c93;
+      transform: rotate(35deg);
+      z-index: 3;
+    }
+
+    .rectangle-two {
+      width: 82px;
+      height: 25px;
+      top: 112px;
+      left: 104px;
+      background: #8ac926;
+      transform: rotate(42deg);
+      z-index: 6;
+    }
+
+    .circle-two {
+      width: 42px;
+      height: 42px;
+      top: 12px;
+      left: 139px;
+      background: #ff924c;
+      border-radius: 50%;
+      z-index: 7;
+    }
+
+    .square-three {
+      width: 38px;
+      height: 38px;
+      top: 145px;
+      left: 22px;
+      background: #1982c4;
+      transform: rotate(-16deg);
+      z-index: 8;
+    }
+
+    .circle-three {
+      width: 48px;
+      height: 48px;
+      top: 142px;
+      left: 88px;
+      background: #ff595e;
+      border-radius: 50%;
+      z-index: 4;
+    }
+
+    .rectangle-three {
+      width: 72px;
+      height: 18px;
+      top: 66px;
+      left: 108px;
+      background: #ffca3a;
+      transform: rotate(72deg);
+      z-index: 9;
+    }
+
+    .square-four {
+      width: 30px;
+      height: 30px;
+      top: 115px;
+      left: 52px;
+      background: #8ac926;
+      transform: rotate(45deg);
+      z-index: 10;
+    }
+
+    .circle-four {
+      width: 25px;
+      height: 25px;
+      top: 48px;
+      left: 65px;
+      background: #6a4c93;
+      border-radius: 50%;
+      z-index: 11;
+    }
+
+    .rectangle-four {
+      width: 54px;
+      height: 16px;
+      top: 174px;
+      left: 132px;
+      background: #1982c4;
+      transform: rotate(-28deg);
+      z-index: 12;
+    }
+
+    .square-five {
+      width: 24px;
+      height: 24px;
+      top: 8px;
+      left: 88px;
+      background: #8ac926;
+      transform: rotate(12deg);
+      z-index: 13;
+    }
+
+    .circle-five {
+      width: 20px;
+      height: 20px;
+      top: 96px;
+      left: 164px;
+      background: #ff595e;
+      border-radius: 50%;
+      z-index: 14;
+    }
+
+    p {
+      max-width: 320px;
+      margin: 0;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.5;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Геометрическая композиция</h1>
+
+  <div class="composition">
+    <div class="shape square-one"></div>
+    <div class="shape rectangle-one"></div>
+    <div class="shape circle-one"></div>
+    <div class="shape square-two"></div>
+    <div class="shape rectangle-two"></div>
+    <div class="shape circle-two"></div>
+    <div class="shape square-three"></div>
+    <div class="shape circle-three"></div>
+    <div class="shape rectangle-three"></div>
+    <div class="shape square-four"></div>
+    <div class="shape circle-four"></div>
+    <div class="shape rectangle-four"></div>
+    <div class="shape square-five"></div>
+    <div class="shape circle-five"></div>
+  </div>
+
+  <p>14 фигур · position · transform · z-index · border-radius</p>
+</body>
+</html>
